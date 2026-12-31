@@ -5,8 +5,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/KSatheesh123/Leetcode/tree/master/0125-valid-palindrome) |
+| [0633-sum-of-square-numbers](https://github.com/KSatheesh123/Leetcode/tree/master/0633-sum-of-square-numbers) |
 ## String
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/KSatheesh123/Leetcode/tree/master/0125-valid-palindrome) |
+## Math
+|  |
+| ------- |
+| [0633-sum-of-square-numbers](https://github.com/KSatheesh123/Leetcode/tree/master/0633-sum-of-square-numbers) |
+## Binary Search
+|  |
+| ------- |
+| [0633-sum-of-square-numbers](https://github.com/KSatheesh123/Leetcode/tree/master/0633-sum-of-square-numbers) |
 <!---LeetCode Topics End-->
